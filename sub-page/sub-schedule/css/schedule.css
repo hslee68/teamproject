@@ -1,0 +1,235 @@
+@charset "utf-8";
+
+/* reset */
+* {margin: 0;padding: 0; box-sizing: border-box;}
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, font, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, tbody, tfoot, thead, tr, th, td{margin:0;padding:0;}
+h1, h2, h3, h4, h5, h6 {font-weight: inherit; font-size: inherit;}
+a {color: inherit; text-decoration: inherit;}
+img {vertical-align: middle;}
+a img {border: none;}
+li {list-style: none;}
+address, em, i {font-style: normal;}
+a:focus {outline: none}
+button:focus {outline: none}
+
+/*topBox schedule, img*/
+/* .wrap.a .inner {padding: 200px 160px 300px 160px; position: relative;}
+.wrap.a .inner .topBox {width: 100%; text-align: center; display: flex; flex-direction: column; align-items: center;}
+.topBox img {width: 45vw; height: auto; margin-bottom: 40px;}
+.topBox .txtBox {position: absolute; line-height: 1; top: 29%;} 
+.topBox .txtBox .maintit {font-size: 13vw; font-weight: 600; margin-bottom: 16px;}
+.topBox .txtBox p {font-size: 1.4vw; color: #777777; font-family: 'Pretendard', sans-serif; font-weight: 500; line-height: 1.6;}
+ before*/
+
+/* 공통요소 */
+body {background: #F5F6FB; font-family: 'Neue Haas Grotesk Display Pro', sans-serif; font-weight: 300;}
+h3 {font-size: 60vw; font-weight: 600;}
+.wrap.a .bigtit {font-size: 3vw; font-weight: 600;}
+.wrap.a .tit {font-size: 3vw; font-weight: 600;}
+.btnInner {all: unset; box-sizing: border-box; cursor: pointer; display: flex; align-items: center; justify-content: space-between; 
+    width: 100%;}
+
+/*topBox schedule, img*/
+.wrap.a .inner {padding: 200px 160px 300px 160px;}
+.wrap.a .inner .topBox {width: 100%; text-align: center; display: flex; flex-direction: column; align-items: center;}
+.topBox img {position: relative; width: 45vw; height: auto; margin-bottom: 2vw; z-index: -1}
+.topBox .txtBox {position: absolute; line-height: 1; top: 42vw;} 
+.topBox .txtBox .maintit {font-size: 13vw; font-weight: 600; margin-bottom: 16px;}
+.topBox .txtBox p {font-size: 1.4vw; color: #777777; font-family: 'Pretendard', sans-serif; font-weight: 500; line-height: 1.6;}
+
+/*calender 중간박스 캘린더, 클래스 목록*/
+.calender .smalltit {font-size: 1.4vw; font-weight: 500;}/*font vw변경*/
+.bottomBox .calender {width: 100%; display: flex; justify-content: space-between; margin-top: 120px; margin-bottom: 60px; align-items: stretch;}
+.calender .leftBox {width: 66%; height: auto; background: #FFFFFF; padding: 4%; border-radius: 20px; border: 2px solid rgba(0, 0, 0, 0.2);} /*inner padding 변경*/
+.calender .leftBox .tit {width: 100%; display: flex; justify-content: space-between; align-items: center; margin-bottom: 12.5vh;}
+.calender .leftBox .tit h3 {width: 86%;}
+.calender .leftBox .tit .movemonthBtn {display: flex; justify-content: space-between; width: 14%;}
+
+.calender .innerBox .selectBtn {width: 50%; display: flex; align-items: center; gap: 24px;  margin-bottom: 9vh;}
+.calender .innerBox .selectBtn .btnInner {padding: 6px 10px 6px 14px; background:#F5F6FB; border-radius: 10px; font-family: 'Pretendard', sans-serif; font-size: 0.85vw; font-weight: 400; white-space: nowrap;}
+.calender .innerBox .selectBtn .btnInner img {right: 0;} /*font vw변경*/
+
+.calender .innerBox .month .dayoftheWeek {width: 100%; display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; margin-bottom: 30px;}
+.calender .innerBox .month h3 {width: auto; text-align: center;}
+.calender .innerBox .month .monthDec {width: 100%; display: grid; grid-template-columns: repeat(7, 1fr); gap: 12px; font-weight: 300; color: #3D3D3D;}
+.calender .innerBox .month .monthDec .day {font-family: 'Pretendard', sans-serif; font-weight: 400; min-width: 5vw; min-height: 10vh; padding: 10px 12px; background: #F5F6FB; border-radius: 10px; font-size: 16px;} /**/
+.calender .innerBox .month .monthDec .day .class {width: 100%; display: flex; justify-content: space-between; padding: 26px 10px 0 10px; flex-wrap: wrap; gap: 4px} /**/
+.calender .innerBox .month .monthDec .day .class span {width: 10px; height: 10px; border-radius: 50%; display: inline-block;}
+.calender .innerBox .month .monthDec .day .class .stepby1M {background: #0ECB7B;}
+.calender .innerBox .month .monthDec .day .class .starter {background: #FFB039;}
+.calender .innerBox .month .monthDec .day .class .learner {background: #F88FEC;}
+.calender .innerBox .month .monthDec .day .class .master {background: #6F47DB;}
+.calender .innerBox .month .monthDec .day {font-size: 16px;}
+
+.calender .rightBox {width: 32%; height: auto; background: #FFFFFF; padding: 4% 3%; border-radius: 20px; border: 2px solid rgba(0, 0, 0, 0.2);} /*inner padding 변경*/
+.calender .rightBox .tit {margin-bottom: 10vh;}
+
+/* .calender .rightBox ul {white-space: nowrap;} */
+.calender .rightBox ul li {width: 100%; padding: 8%; background: #F5F6FB; margin-bottom: 32px; border-radius: 10px; border: none;}
+.calender .rightBox ul li:last-child {margin-bottom: 0;}
+.calender .rightBox .innerBox {width: 100%; display: flex; gap: 2vw;}
+.calender .rightBox .innerBox img {width: 28px; height: 28px;}
+.calender .rightBox ul li .className {width: 100%; display: flex; align-items: end; margin-bottom: 16px; flex-wrap: wrap;}
+.calender .rightBox ul li .className .smalltit {font-size: 1.5vw; font-weight: 500; margin-right: 20px;} /*font vw변경*/
+.calender .rightBox ul li .className .instructor {font-family: 'Pretendard', sans-serif; font-weight: 500; color: #000; margin-bottom: 4px;}
+.calender .rightBox ul li p {flex-wrap: wrap; font-family: 'Pretendard', sans-serif; font-weight: 400; font-size: 0.8vw; color: #777; line-height: 1.2;} /*font vw변경*/
+
+/*moreView*/
+.moreView {width: 100%; display: flex; justify-content: space-between;}
+.moreView .mvButton {width: 49%; background: #fff; padding: 45px; text-align: center; border-radius: 20px; border: 2px solid rgba(0, 0, 0, 0.2); position: relative;}
+.moreView .mvButton .btnInner {justify-content: center;}
+.moreView .mvButton .txt {font-family: 'Pretendard', sans-serif; font-weight: 400; font-size: 0.8vw; color: #777;} /*font vw변경*/
+.moreView img {position: absolute; top: 20px; right: 30px;}
+
+
+/*classinformCard*/
+/* .classinformCard .cardInner {width: 520px; max-width: 90%; position: relative;}
+.classinformCard img {width: 100%; height: auto; display: block;}
+.classinformCard .txtBox {width: 100%; position: absolute; padding: 45px; inset: 0; color: #fff; justify-content: space-between;}
+.classinformCard .txtBox .smallTit {font-size: 26px; font-weight: 500;}
+.classinformCard .txtBox .topBox {width: 100%; display: flex; justify-content: space-between; margin-bottom: 600px;}
+.classinformCard .txtBox .topBox .leftBox {width: 80%; display: flex; align-items: center;}
+.classinformCard .txtBox .topBox .leftBox .icon {width: 64px; height: 64px; background: #F5F6FB; padding: 16px; border-radius: 100%;
+    margin-right: 16px;}
+.classinformCard .txtBox .topBox .leftBox .icon img {width: 100%; align-items: center;}
+.classinformCard .txtBox .topBox .btnInner {width: 45px; height: 45px;}
+
+.classinformCard .txtBox .bottomBox {display: flex; justify-content: space-between; align-items: flex-end;}
+.classinformCard .txtBox .bottomBox .tit {width: 100%; display: flex; align-items: end;}
+.classinformCard .txtBox .bottomBox h3 {margin-right: 16px;}
+.classinformCard .txtBox .bottomBox .classBox {margin-bottom: 4px;}
+.classinformCard .txtBox .bottomBox .classBox .informBox {margin-bottom: 16px;}
+.classinformCard .txtBox .bottomBox .classBox .informBox .inform {margin-bottom: 20px;}
+.classinformCard a img {width: 191px; height: 62px; position: absolute; right: 45px;}
+.classinformCard {position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); display: none; z-index: 10;
+    display: flex; justify-content: center; align-items: center; opacity: 0; pointer-events: none; transition: 0.3s;}
+.classinformCard.active {opacity: 1; pointer-events: auto;} */
+
+
+/*반응형*/
+
+/*~1300*/
+@media screen and (max-width: 1300px) {
+    .wrap.a .visual h3 {font-size: 3.5vw; font-weight: 600;}
+
+    .wrap.a .inner {padding: 150px 24px 200px 24px;}
+    .wrap.a .visual .topBox img {width: 45vw; margin-bottom: 1vw;}
+    .wrap.a .topBox .txtBox {line-height: 0.8; top: 45vw;}
+    .wrap.a .topBox .txtBox .maintit {font-size: 11.5vw; text-align: center;}
+    .wrap.a .topBox .txtBox p {font-size: 1.85vw;}
+
+    .wrap.a .visual .bottomBox .calender {background: #ffffff; border-radius: 20px; border: 2px solid rgba(0, 0, 0, 0.2); margin-top: 12vh; margin-bottom: 30px;}
+    .wrap.a .visual .bottomBox .calender .leftBox, .wrap.a .visual .bottomBox .calender .rightBox {background: none; border: none; border-radius: 0; padding: 0;}
+    .wrap.a .visual .bottomBox .calender .leftBox {width: 65%; padding: 5% 3% 5% 5%;} 
+    .wrap.a .visual .bottomBox .calender .leftBox .tit {margin-bottom: 12vh;}
+    .wrap.a .visual .bottomBox .calender .leftBox .tit h3 {width: 82%;}
+    .wrap.a .visual .bottomBox .calender .leftBox .tit .movemonthBtn {width: 18%;}
+    .wrap.a .visual .bottomBox .calender .leftBox .tit .movemonthBtn img {width: 70%; height: auto;}
+
+    .wrap.a .visual .bottomBox .calender .innerBox .selectBtn {margin-bottom: 6vh;}
+    .wrap.a .visual .bottomBox .calender .innerBox .selectBtn .btnInner {font-size: 12px; padding: 4px 9px 4px 12px; border-radius: 6px;}
+    .wrap.a .visual .bottomBox .calender .innerBox .selectBtn .btnInner img {width: 20px; height: auto;}
+    .wrap.a .visual .bottomBox .calender .innerBox .month .dayoftheWeek {gap: 8px; margin-bottom: 16px;}
+    .wrap.a .visual .bottomBox .calender .innerBox .month .dayoftheWeek h3 {font-size: 1.5vw; font-weight: 500;}
+    .wrap.a .visual .bottomBox .calender .innerBox .month .monthDec {gap: 8px;}
+    .wrap.a .visual .bottomBox .calender .innerBox .month .monthDec .day {min-width: 4vw; min-height: 8vh; padding: 7px 9px 0 9px; border-radius: 5px; font-size: 10px;}
+    .wrap.a .visual .bottomBox .calender .innerBox .month .monthDec .day .class {gap: 4px; padding: 24px 6px 0 6px;}
+    .wrap.a .visual .bottomBox .calender .innerBox .month .monthDec .day .class span {width: 8px; height: 8px;}
+
+    .wrap.a .visual .bottomBox .calender .rightBox {width: 35%; padding: 5% 5% 5% 3%;}
+    .wrap.a .visual .bottomBox .calender .rightBox .tit {margin-bottom: 16vh;}
+    .wrap.a .visual .bottomBox .calender .rightBox img {width: 25px; height: 26px;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li {margin-bottom: 16px;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li:last-child {margin-bottom: 0;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li .className {margin-bottom: 12px;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li .className .smalltit {font-size: 1.7vw;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li .className .instructor {font-size: 0.92vw; margin-bottom: 2px;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li p {font-size: 0.9vw; line-height: 13.5px;}
+
+    .wrap.a .visual .moreView .mvButton {padding: 32px;}
+    .wrap.a .visual .moreView .mvButton img {width: 40px; top: 15px; right: 20px;}
+    .wrap.a .visual .moreView .mvButton .txtBox .txt {font-size: 0.92vw;}
+    .wrap.a .visual .moreView .mvButton .txtBox .bigtit {font-size: 3.8vw;}
+}
+
+
+/*~768*/
+@media screen and (max-width: 800px) {
+    .wrap.a .visual h3 {font-size: 4.5vw; font-weight: 600;}
+
+    .wrap.a .inner {padding: 80px 20px 200px 20px;}
+    .wrap.a .visual .topBox img {width: 50vw; margin-bottom: 1vw;}
+    .wrap.a .inner .topBox .txtBox {text-align: center; top: 49vw; line-height: 0.5; left: 20px; right: 20px;}
+    .wrap.a .inner .topBox .txtBox .maintit {font-size: 14vw; margin-bottom: 2.5vh;}
+    .wrap.a .inner .topBox .txtBox p {font-size: 2.5vw;}
+
+    .wrap.a .visual .bottomBox .calender {background: none; border: none; border-radius: none;  display: block; margin-top: 9vh;}
+    .wrap.a .visual .bottomBox .calender .leftBox {width: 100%; background: #fff; border-radius: 15px; border: 2px solid rgba(0, 0, 0, 0.2); margin-bottom: 30px;}
+    .wrap.a .visual .bottomBox .calender .leftBox .tit {margin-bottom: 72px;}
+    .wrap.a .visual .bottomBox .calender .leftBox .tit h3 {width: 82%;}
+    .wrap.a .visual .bottomBox .calender .leftBox .tit .movemonthBtn {width: 18%;}
+
+    .wrap.a .visual .bottomBox .calender .innerBox .selectBtn {width: 50%; margin-bottom: 36px;}
+    .wrap.a .visual .bottomBox .calender .innerBox .month .monthDec {gap: 9px;}
+    .wrap.a .visual .bottomBox .calender .innerBox .month .monthDec .day {min-width: 2vw; min-height: 7.5vh; padding: 12px 10px 0 10px; border-radius: 5px;}
+    .wrap.a .visual .bottomBox .calender .innerBox .month .monthDec .day .class {gap: 2px; padding: 16px 4px 0 4px;}
+    .calender .innerBox .month .monthDec .day .class span {width: 5px; height: 5px; border-radius: 50%; display: inline-block;}
+
+    .wrap.a .visual .bottomBox .calender .rightBox {width: 100%; background: #fff; border-radius: 15px; border: 2px solid rgba(0, 0, 0, 0.2);}
+    .wrap.a .visual .bottomBox .calender .rightBox .tit {margin-bottom: 28px;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul {display: flex; flex-wrap: wrap; gap: 12px;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li {width: 48%; padding: 5%; background: #F5F6FB; border-radius: 10px; border: none; margin-bottom: 0;}
+    .wrap.a .visual .bottomBox .calender .rightBox .innerBox img {width: 24px; height: 25px; margin-right: 28px;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li .className {margin-bottom: 14px; display: flex; align-items: end;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li .className .smalltit {font-size: 22px; margin-right: 12px;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li .className .instructor {font-size: 1.5vw; margin-bottom: 2px;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li p {font-size: 1.3vw;}
+    
+
+    .wrap.a .visual .moreView .mvButton {border-radius: 15px; padding: 25px;}
+    .wrap.a .visual .moreView .mvButton img {top: 12px; right: 12px; width: 5vw;}
+    .wrap.a .visual .moreView .mvButton .txtBox .txt {font-size: 1.5vw;}
+    .wrap.a .visual .moreView .mvButton .txtBox .bigtit {font-size: 6vw;}
+}
+
+/*~390*/
+@media screen and (max-width: 400px) {
+    .wrap.a .visual h3 {font-size: 6.5vw; font-weight: 600;}
+
+    .wrap.a .inner {padding: 50px 16px 100px 16px}
+    .wrap.a .inner .topBox img {width: 75vw;}
+    .wrap.a .inner .topBox .txtBox {line-height: 32px; top: 71vw;}
+    .wrap.a .inner .topBox .txtBox .maintit {font-size: 12vw; margin-bottom: 1.4vh;}
+    .wrap.a .inner .topBox .txtBox p {font-size: 3vw; letter-spacing: 0;}
+
+
+    .wrap.a .visual .bottomBox .calender .leftBox {padding: 15px 24px 24px 24px;}
+    .wrap.a .visual .bottomBox .calender .leftBox .tit {margin-bottom: 42px;}
+    .wrap.a .visual .bottomBox .calender .leftBox .tit h3 {width: 80%;}
+    .wrap.a .visual .bottomBox .calender .leftBox .tit .movemonthBtn {width: 20%;}
+    .wrap.a .visual .bottomBox .calender .leftBox .tit .movemonthBtn img {width: 16px; height: auto;}
+    
+    .wrap.a .visual .bottomBox .calender .innerBox .selectBtn {width: 50%; margin-bottom: 24px; gap: 12px;}
+    .wrap.a .visual .bottomBox .calender .innerBox .selectBtn .btnInner {font-size: 9px; padding: 2px 4px 2px 8px; border-radius: 5px;}
+    .wrap.a .visual .bottomBox .calender .innerBox .selectBtn .btnInner img {width: 12px;}
+    .wrap.a .visual .bottomBox .calender .innerBox .month .dayoftheWeek h3 {font-size: 2.5vw;}
+    .wrap.a .visual .bottomBox .calender .innerBox .month .monthDec {gap: 5px;}
+    .wrap.a .visual .bottomBox .calender .innerBox .month .monthDec .day {min-height: 33px; padding: 5px 6px 0 6px; border-radius: 3px; font-size: 7px;}
+    .wrap.a .visual .bottomBox .calender .innerBox .month .monthDec .day .class {gap: 2px; padding: 5px 2px;}
+    .wrap.a .visual .bottomBox .calender .innerBox .month .monthDec .day .class span {width: 4px; height: 4px;}
+
+    .wrap.a .visual .bottomBox .calender .rightBox .tit {font-size: 24px; margin-bottom: 22px;}
+    .wrap.a .visual .bottomBox .calender .rightBox {width: 100%; padding: 25px;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li {width: 100%;}
+     .wrap.a .visual .bottomBox .calender .rightBox ul li .className {margin-bottom: 12px;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li .className .smalltit {font-size: 20px; margin-right: 12px;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li .className .instructor {font-size: 10px; margin-bottom: 2px;}
+    .wrap.a .visual .bottomBox .calender .rightBox ul li p {font-size: 9px; line-height: 13.5px;}
+
+    .wrap.a .visual .moreView {width: 100%; display: block;}
+    .wrap.a .visual .moreView .mvButton {width: 100%;}
+    .wrap.a .visual .moreView .mvButton img {top: 12px; right: 12px; width: 8vw;}
+    .wrap.a .visual .moreView .mvButton:first-child {width: 100%; margin-bottom: 24px;}
+        .wrap.a .visual .moreView .mvButton .txtBox .txt {font-size: 2.5vw;}
+    .wrap.a .visual .moreView .mvButton .txtBox .bigtit {font-size: 9vw;}   
+}

@@ -1,0 +1,256 @@
+@charset "utf-8";
+
+/* reset */
+* {margin: 0;padding: 0; box-sizing: border-box;}
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, font, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, tbody, tfoot, thead, tr, th, td{margin:0;padding:0;}
+h1, h2, h3, h4, h5, h6 {font-weight: inherit; font-size: inherit;}
+a {color: inherit; text-decoration: inherit;}
+img {vertical-align: middle;}
+a img {border: none;}
+li {list-style: none;}
+address, em, i {font-style: normal;}
+a:focus {outline: none}
+button:focus {outline: none}
+
+
+/* 공통요소 */
+body {font-family: 'NeueHaasDisplay',sans-serif; font-size: 18px; font-weight: 300;}
+.inner {margin: 100px auto; padding: 0 100px;}
+.inner .textBox {margin-bottom: 120px;}
+.inner .textBox .tit {font-size: 100px; text-align: center; margin: 32px 0 43px; font-weight: 400; -webkit-text-stroke: 1px #000;}
+.inner .textBox .subTit.en { color: #969699; text-align: center; font-weight: 300;}
+.inner .textBox .subTit.kr {font-size: 22px; color: #7D7D7D; text-align: center;}
+
+
+/* section dancer-news */
+.dancer-news .inner .btn-wrap {width: 117px; height: 44px; margin-left: auto; margin-bottom: 100px;}
+.dancer-news .inner .btn-wrap a {width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;}
+.dancer-news .inner .btn-wrap span {font-size: 34px; margin-right: 16px;} 
+.dancer-news .inner .btn-wrap img {margin-bottom: 12px;}
+
+.dancer-news .inner ul {display: flex; justify-content: space-between;}
+.dancer-news .inner ul li {width: 49%; min-width: 0;}
+.dancer-news .inner ul li .card {position: relative; ; display: block; width: 100%; height: 826px; border-radius: 30px; overflow: hidden; min-width: 0;}
+.dancer-news .inner ul li .card.a {background: url(../img/sub-page-dancer-news-card-bg-1.png) no-repeat center/cover;}
+.dancer-news .inner ul li .card.b {background: url(../img/sub-page-dancer-news-card-bg-2.png) no-repeat center/cover;}
+.dancer-news .inner ul li .card .text-box {position: absolute; inset: 0; padding: 90px; box-sizing: border-box; min-width: 0; display: flex; flex-direction: column;}
+.dancer-news .inner ul li .card .text-box h2 {font-size: 110px; color: #fff; margin-bottom: auto; word-break: break-word;}
+.dancer-news .inner ul li .card .text-box h2 span {font-size: 70px; display: block;}
+.dancer-news .inner ul li .card .text-box p {color: #B5B5B5; word-break: break-word;}
+
+/* .dancer-news .inner ul li .card .text-box p.bottom {margin-top: 53px;} */
+
+/* section review */
+/* ul-li 공통요소*/
+.review .review-list {display: flex; justify-content: space-between;}
+.review .review-list .review-card {width: 32.5%;}
+
+/* li-left */
+/* li - reveiw-card-summary */
+.review-card-summary {padding: 40px; border-radius: 30px; margin-bottom: 246px; background: #e7e9ee;}
+.review-card-summary-top .review-score {display: flex; justify-content: space-between; margin-bottom: 112px;}
+.review-card-summary-top .review-score .score {width: 48%; font-size: 110px;}
+.review-card-summary-top .review-score .score span {font-size: 36px; color: #9D9D9D;}
+.review-card-summary-bottom {display: flex; justify-content: center;}
+.review-card-summary-bottom .rated {width: 25%;}
+.review-card-summary-bottom .rated .rate {margin-bottom: 17px;}
+.review-card-summary-bottom .rated span {display: block; width: 25px; height: 2px; background: #818181; margin-bottom: 17px;}
+.review-card-summary-bottom a {width: 50%; margin-top: 43px; width: 75%; justify-content: flex-end; display: flex;}
+/* li-reveiw-info */
+.review-info .review-info-top {display: flex; margin-bottom: 41px;}
+.review-info .review-info-top img {margin-right: 13px;}
+.review-info .review-info-top span {width: 18px; height: 2px; background: #000; display: block; background: #818181; margin-right: 13px; margin-top: 26px;}
+.review-info .review-info-top .rate {margin-top: 15px;}
+
+/* li-middle */
+/* li-review-card-teacher */
+.review-card-teacher {display: flex; justify-content: space-between; padding: 40px; background: #e7e9ee; border-radius: 20px; margin-bottom: 28px;}
+.review-card-teacher .img {width: 15%;}
+.review-card-teacher .img img {width: 100%;}
+.review-card-teacher .txtBox {width: 80%;}
+.review-card-teacher .txtBox h3 {margin:5px 0 8px; font-size: 24px;}
+.review-card-teacher .txtBox .txt {color: #818181;}
+/* li-review-student */
+.review-student {padding: 40px; background: #e7e9ee; border-radius: 30px; margin-bottom: 28px;}
+.review-student-top {margin-bottom: 144px;}
+.review-student-top .tit {font-size: 32px; margin-bottom: 23px;}
+.review-student-top span {display: block; width: 25px; height: 3px; background: #0ECB7B; margin-bottom: 23px;}
+.review-student-top .class {font-size: 24px; color: #0ECB7B; font-weight: 500;}
+.review-student img {margin-bottom: 45px;}
+.review-student .txt {color: #818181;}
+
+/* li-right */
+.review-student.small .review-student-top {margin-bottom: 85px;}
+.review-student.small img {margin-bottom: 40px;}
+.review-student.small .review-student-top span.pink {background: #F88FEC;}
+.review-student.small .review-student-top span.yellow {background: #FFB039;}
+.review-student.small .review-student-top .class.pink {color: #F88FEC;}
+.review-student.small .review-student-top .class.yellow {color: #FFB039;}
+
+
+
+
+/* 반응형 - responsive web */
+/* pc모드 -> 1720px ~ 1401px
+@media screen and (max-width: 1720px) {
+    .review-card-summary-top .review-score .score {font-size: 65px;}
+    .score-label {font-size: 14px;}
+    .review-card-summary-bottom a img {width: 80%; height: 80%; margin-top: 20px;}
+} */
+
+
+/* pc모드 -> 1024px ~ 769px */
+@media screen and (max-width: 1400px) {
+    /* 공통요소 */
+    .inner {padding: 0 24px;}
+    .inner .textBox {margin-bottom: 183px;}
+    .inner .textBox .tit {font-size: 70px; margin-bottom: 20px;}
+    .inner .textBox .subTit.en {font-size: 16px; margin-bottom: 30px;}
+    .inner .textBox .subTit.kr {font-size: 18px;}
+    
+    /* review */
+    /* review left */
+    .review .review-list {flex-wrap: wrap;}
+    .review .review-list .review-card {width: 49%;}
+    .review .review-list .review-card.right {width: 100%; display: flex; justify-content: space-between;}
+    .review .review-list .review-card.right .review-student {width: 49%;}
+    .review .review-list .review-card.left .review-card-summary {margin-bottom: 234px; padding: 37px; border-radius: 25px;}
+    .review .review-list .review-card.left .review-card-summary .review-card-summary-bottom a {margin-top: 17px;}
+    .review .review-list .review-card.left .review-card-summary .review-card-summary-bottom a img {width: 70%; height: 70%; margin-top: 20px;}
+    .review .review-list .review-card.middle .review-card-teacher {padding: 37px;}
+    .review-card-summary-top .review-score .score {font-size: 70px;}
+    .review-card-summary-top .review-score .score-label {font-size: 14px;}
+    .review-card-summary-top .review-score .score span {font-size: 32px;}
+    .review-card-summary-top .review-score {margin-bottom: 81px;}
+    .review-card-summary-bottom .rated .rate {font-size: 16px;}
+    .review .review-info .info-txt {font-size: 14px;}
+    .review-info .review-info-top .rate {font-size: 16px;}
+    /* review-middle */
+    .review-card-teacher {padding: 37px; border-radius: 25px;}
+    .review-card-teacher .txtBox h3 {font-size: 20px; margin: 2px 0 8px;}
+    .review-card-teacher .txtBox .txt {font-size: 14px;}
+    .review-student {padding: 37px; border-radius: 25px;}
+    .review-student img {width: 30%;}
+    .review-student .tit {font-size: 26px;}
+    .review-student .class {font-size: 20px;}
+    .review-student .txt {font-size: 14px;}
+    .review-card-teacher {margin-bottom: 0;}
+    .review-student {margin: 20px 0;}
+    .review .review-list .review-card.right .review-student.small {margin-top: 20px;}
+
+
+
+    /* dancer-news */
+    .dancer-news .inner ul li .card {height: 469px; border-radius: 20px;}
+    .dancer-news .inner ul li .card .text-box {padding: 60px;}
+    .dancer-news .inner ul li .card .text-box h2 {font-size: 60px;}
+    .dancer-news .inner ul li .card .text-box h2 span {font-size: 36px;}
+    .dancer-news .inner ul li .card .text-box p {font-size: 14px;}
+    .dancer-news .inner ul li .card.a {background: url(../img/sub-page-dancer-news-card-bg-1-1024.png) no-repeat center/cover;}
+    .dancer-news .inner ul li .card.b {background: url(../img/sub-page-dancer-news-card-bg-2-1024.png) no-repeat center/cover;}
+
+    .dancer-news .inner .btn-wrap {margin-bottom: 60px;}
+    .dancer-news .inner .btn-wrap a span {font-size: 30px;}
+    .dancer-news .inner .btn-wrap a img {margin-bottom: 0px; width: 20%;}
+}
+
+
+@media screen and (max-width: 768px) {
+    /* textBox */
+    .inner {padding: 0 20px;}
+    .inner .textBox {margin-bottom: 100px;}
+    .inner .textBox .tit {font-size: 42px; margin: 16px 0 30px;}
+    .inner .textBox .subTit.en {font-size: 14px;}
+    .inner .textBox .subTit.kr {font-size: 16px;}
+    /* review-card left */
+    .review .review-list .review-card.left .review-card-summary {margin-bottom: 36px;}
+    .review-score {display: flex; flex-wrap: wrap; margin-bottom: 30px;}
+    .review-card-summary-top .review-score {margin-bottom: 30px;}
+    .review-card-summary-bottom a {margin-top: 20px;}
+    .review-info .review-info-top {flex-wrap: wrap; margin-bottom: 20px;}
+    .review-card-summary-top .review-score .score {width: 100%; font-size: 60px; margin-bottom: 10px;}
+    .score-label {width: 100%;}
+    .review-card-summary {padding: 30px; border-radius: 20px; margin-bottom: 0px;}
+    .review-card-summary-bottom {display: flex; flex-wrap: wrap;}
+    .review-card-summary-bottom a {width: 100%;}
+    .review-card-summary-bottom a img {width: 100%}
+    .review-card-summary-bottom .rated {width: 100%;}
+
+    .review-card.middle {height: 100%;}
+    .review .review-list .review-card.middle .review-card-teacher {padding: 35px; border-radius:20px; margin-bottom: 0;}
+    .review-card-teacher .txtBox h3 {font-size: 18px; margin: 0px 0 4px;}
+    .review-student-top .tit {font-size: 20px;}
+    .review-student {padding: 35px; border-radius: 20px; margin-bottom: 16px; margin-top: 16px;}
+    .review-student img {margin-bottom: 25px;}
+    .review-student.small img {margin-bottom: 25px;}
+    .review-student-top {margin-bottom: 180px;}
+    .review .review-list .review-card .review-student .review-student-top .tit {margin-bottom: 16px;}
+    .review .review-list .review-card .review-student .review-student-top span {margin-bottom: 12px;}
+    .review .review-list .review-card .review-student img {margin-bottom: 16px;}
+
+
+
+    /* dancer-news */
+    .dancer-news .inner .btn-wrap a span {font-size: 30px;}
+    .dancer-news .inner .btn-wrap {margin-bottom: 50px;}
+    .dancer-news .inner ul {flex-wrap: wrap;}
+    .dancer-news .inner ul li {width: 100%; margin-bottom: 20px;}
+    .dancer-news .inner ul li .card .text-box {padding: 70px;}
+    .dancer-news .inner ul li .card .text-box h2 {font-size: 60px;}
+    .dancer-news .inner ul li .card .text-box h2 span {font-size: 30px;}
+    .dancer-news .inner ul li .card .text-box p {font-size: 16px;}
+    .dancer-news .inner ul .card:nth-child(1) {background: url(../img/sub-page-dancer-news-card-bg-1.png) no-repeat center/cover}
+    .dancer-news .inner ul .card:last-child {background: url(../img/sub-page-dancer-news-card-bg-2.png) no-repeat center/cover;}
+}
+
+
+@media screen and (max-width: 390px){
+    .inner {padding: 0 16px;}
+    .inner .textBox {margin-bottom: 80px;}
+    .inner .textBox .tit {font-size: 30px; margin: 16px 0 14px}
+    .inner .textBox .subTit.en {font-size: 12px;}
+    .inner .textBox .subTit.kr {font-size: 14px;}
+
+
+    /* ul */
+    .review .review-list{flex-wrap: wrap;}
+    .review .review-list .review-card {width: 100%;}
+    /* left */
+    .review-score {flex-wrap: nowrap;}
+    .review-card-summary-top .review-score .score {width: 48%; font-size: 50px;}
+    .review-card-summary-top .review-score .score-label {font-size: 12px; width: 48%;}
+    .review-card-summary-bottom {flex-wrap: nowrap;}
+    .review-card-summary-bottom .rated {width: 48%;}
+    .review-card-summary-bottom a {width: 48%; display: block;}
+    .review .review-list .review-card.left .review-card-summary .review-card-summary-bottom a img {width: 100%;}
+    .review .review-list .review-card .review-info {display: none;}
+    .review .review-list .review-card.left .review-card-summary {margin-bottom: 16px; padding: 30px; border-radius: 15px;}
+    .review-card-summary-bottom .rated .rate {font-size: 14px; margin-bottom: 10px;}
+    .review-card-summary-bottom .rated span {margin-bottom: 10px;}
+    .rated img {width: 60%;}
+    /* middle */
+    .review .review-list .review-card.middle {display: flex; flex-wrap: wrap;}
+    .review .review-list .review-card.middle .review-card-teacher {width: 100%;}
+    /* right */
+    .review .review-list .review-card.right {flex-wrap: wrap;}
+    .review .review-list .review-card.right .review-student.small {width: 100%; margin-bottom: 0; padding: 30px; border-radius: 15px;}
+    .review .review-list .review-card .review-student .txt {font-size: 12px;}
+    .review .review-list .review-card .review-student img {margin-bottom: 16px;}
+    .review .review-list .review-card .review-student .review-student-top {margin-bottom: 85px;}
+    .review .review-list .review-card .review-student .review-student-top .tit {margin-bottom: 16px;}
+    .review .review-list .review-card .review-student .review-student-top span {margin-bottom: 12px;}
+    .review-card-teacher .txtBox h3 {font-size: 18px;}
+    .review .review-list .review-card.middle .review-card-teacher {padding: 30px; border-radius: 15px;}
+
+
+    /* dancer-news */
+    .dancer-news .inner .btn-wrap a span {font-size: 20px;}
+    .dancer-news .inner .btn-wrap {margin-bottom: 21px;}
+
+    .dancer-news .inner ul li .card .text-box {padding: 40px;}
+    .dancer-news .inner ul li .card .text-box h2 {font-size: 46px;}
+    .dancer-news .inner ul li .card .text-box h2 span {font-size: 26px;}
+    .dancer-news .inner ul li .card .text-box p {font-size: 12px;}
+    .dancer-news .inner ul li .card.a {background: url(../img/sub-page-dancer-news-card-bg-1-390.png) no-repeat center/cover;}
+    .dancer-news .inner ul li .card.b {background: url(../img/sub-page-dancer-news-card-bg-2-390.png) no-repeat center/cover;}
+}
